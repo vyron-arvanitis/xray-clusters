@@ -1,7 +1,5 @@
 physics_data/
 __pychache__/
-final_results/
-model_results/
 *.keras
 __pycache__/
 *.pyc
