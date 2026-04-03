@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xray-clusters"
+version = "0.1.0"
+description = "CNN experiments for X-ray cluster mass estimation."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+xray-train = "xray_clusters.pipeline:main"
+xray-tune = "xray_clusters.tuning:main"

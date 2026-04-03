@@ -1,5 +1,8 @@
 physics_data/
-__pychache__/
-*.keras
 __pycache__/
 *.pyc
+*.keras
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
